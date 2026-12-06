@@ -1,0 +1,27 @@
+{
+  "name": "bloglist",
+  "version": "0.0.1",
+  "description": "",
+  "license": "MIT",
+  "author": "Kent Pabes",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=production node index.js",
+    "dev": "cross-env NODE_ENV=development node --watch index.js",
+    "test": "cross-env NODE_ENV=test node --test",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.4",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "lodash": "^4.18.1",
+    "mongoose": "^9.10.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.1"
+  }
+}

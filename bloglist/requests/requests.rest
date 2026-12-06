@@ -1,0 +1,57 @@
+GET http://localhost:3003/api/blogs
+
+###
+POST http://localhost:3003/api/blogs
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImhlbGxhcyIsImlkIjoiNmIwZGM5NTk5ZTY5YzIxZWYzMWU0NzkxIiwiaWF0IjoxNzk2NTQxMDAzLCJleHAiOjE3OTY1NDQ2MDN9.Ifm6dV627yjIt9FBkjyfyXa2pXoGa7zOi1oR93fk68E
+
+{
+  "title": "7th Blog",
+  "author": true,
+  "url": "fagg1.com",
+  "likes": 16
+}
+
+###
+POST http://localhost:3003/api/users
+Content-Type: application/json
+
+{
+  "username": "hellas",
+  "name": "Arto Hellas",
+  "password": "hellas"
+}
+
+###
+POST http://localhost:3003/api/users
+Content-Type: application/json
+
+{
+  "username": "root123",
+  "name": "Superuser",
+  "password": "mluukai"
+}
+
+###
+POST http://localhost:3003/api/login
+Content-Type: application/json
+
+{
+  "username": "hellas",
+  "password": "hellas"
+}
+
+###
+POST http://localhost:3003/api/login
+Content-Type: application/json
+
+{
+  "username": "root123",
+  "password": "mluukai"
+}
+###
+DELETE http://localhost:3003/api/blogs/6b150a6d3b1c989e23a36696
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImhlbGxhcyIsImlkIjoiNmIwZGM5NTk5ZTY5YzIxZWYzMWU0NzkxIiwiaWF0IjoxNzk2NTQxMDAzLCJleHAiOjE3OTY1NDQ2MDN9.Ifm6dV627yjIt9FBkjyfyXa2pXoGa7zOi1oR93fk68E
+
+###
+GET http://localhost:3003/api/blogs/6b0dce5bd96ddf8ff6f7f2c1
